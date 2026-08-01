@@ -7,13 +7,13 @@ import { SectionHeading } from "./SectionHeading";
 
 export function Contact() {
   const [state, setState] = useState({ name: "", phone: "", message: "" });
-  const [errors, setErrors] = useState<Record<string, string>>({});
+  const [errors, setErrors] = useState<{ name?: string; phone?: string; message?: string }>({});
   const [sending, setSending] = useState(false);
   const [sent, setSent] = useState(false);
 
   const submit = (event: React.FormEvent) => {
     event.preventDefault();
-    const next: Record<string, string> = {};
+    const next: { name?: string; phone?: string; message?: string } = {};
     if (state.name.trim().length < 2) next.name = "Please enter your name";
     if (!/^[6-9]\d{9}$/.test(state.phone.trim()))
       next.phone = "Enter a valid 10-digit mobile number";
