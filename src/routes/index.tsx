@@ -7,6 +7,7 @@ import { Faq } from "@/components/site/Faq";
 import { FloatingActions } from "@/components/site/FloatingActions";
 import { Footer } from "@/components/site/Footer";
 import { Gallery } from "@/components/site/Gallery";
+import { GovtIdentityBar } from "@/components/site/GovtIdentityBar";
 import { Hero } from "@/components/site/Hero";
 import { HowToRegister } from "@/components/site/HowToRegister";
 import { ImportantDates } from "@/components/site/ImportantDates";
@@ -45,6 +46,7 @@ function Index() {
   return (
     <div className="min-h-screen bg-background">
       <TopUtilityBar />
+      <GovtIdentityBar />
       <Navbar />
       <NoticeMarquee />
       <main>
