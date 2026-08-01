@@ -65,10 +65,10 @@ export function CountUp({
   format = "en-IN",
 }: {
   to: number;
-  duration?: number;
-  prefix?: string;
-  suffix?: string;
-  format?: string;
+  duration?: number | undefined;
+  prefix?: string | undefined;
+  suffix?: string | undefined;
+  format?: string | undefined;
 }) {
   const { ref, inView } = useInView<HTMLSpanElement>();
   const [value, setValue] = useState(0);
