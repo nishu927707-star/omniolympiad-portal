@@ -14,7 +14,96 @@ export type Database = {
   }
   public: {
     Tables: {
-      [_ in never]: never
+      exam_results: {
+        Row: {
+          created_at: string
+          grade: string
+          id: string
+          max_score: number
+          national_rank: number
+          roll_number: string
+          school_name: string
+          state_rank: number
+          student_class: string
+          student_name: string
+          total_score: number
+        }
+        Insert: {
+          created_at?: string
+          grade: string
+          id?: string
+          max_score?: number
+          national_rank: number
+          roll_number: string
+          school_name: string
+          state_rank: number
+          student_class: string
+          student_name: string
+          total_score: number
+        }
+        Update: {
+          created_at?: string
+          grade?: string
+          id?: string
+          max_score?: number
+          national_rank?: number
+          roll_number?: string
+          school_name?: string
+          state_rank?: number
+          student_class?: string
+          student_name?: string
+          total_score?: number
+        }
+        Relationships: []
+      }
+      registrations: {
+        Row: {
+          city: string
+          created_at: string
+          district: string
+          email: string
+          id: string
+          medium: string
+          parent_name: string
+          payment_status: string
+          phone: string
+          school_name: string
+          state: string
+          student_class: string
+          student_name: string
+        }
+        Insert: {
+          city: string
+          created_at?: string
+          district: string
+          email: string
+          id?: string
+          medium?: string
+          parent_name: string
+          payment_status?: string
+          phone: string
+          school_name: string
+          state: string
+          student_class: string
+          student_name: string
+        }
+        Update: {
+          city?: string
+          created_at?: string
+          district?: string
+          email?: string
+          id?: string
+          medium?: string
+          parent_name?: string
+          payment_status?: string
+          phone?: string
+          school_name?: string
+          state?: string
+          student_class?: string
+          student_name?: string
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never
