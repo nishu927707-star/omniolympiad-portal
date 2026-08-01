@@ -77,7 +77,7 @@ export function Faq() {
                     <span
                       className={`grid size-8 shrink-0 place-items-center rounded-full border transition-all duration-300 ${
                         isOpen
-                          ? "rotate-135 border-primary text-primary"
+                          ? "rotate-[135deg] border-primary text-primary"
                           : "border-border text-muted-foreground"
                       }`}
                       aria-hidden="true"

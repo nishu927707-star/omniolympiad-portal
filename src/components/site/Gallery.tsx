@@ -55,7 +55,7 @@ export function Gallery() {
 
       {active !== null ? (
         <div
-          className="fixed inset-0 z-60 grid place-items-center bg-ink/85 p-4 backdrop-blur-sm"
+          className="fixed inset-0 z-[60] grid place-items-center bg-ink/85 p-4 backdrop-blur-sm"
           role="dialog"
           aria-modal="true"
           aria-label="Gallery image"
