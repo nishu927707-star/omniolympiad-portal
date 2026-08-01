@@ -6,7 +6,7 @@ export function Logo({ className = "h-12" }: { className?: string }) {
       src={logo.url}
       alt="Omniolympiad — Lead, Excel, Pass It On"
       className={`${className} w-auto object-contain`}
-      style={{ mixBlendMode: "multiply" }}
+      loading="eager"
     />
   );
 }

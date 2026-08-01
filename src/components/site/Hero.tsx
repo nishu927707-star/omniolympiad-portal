@@ -1,113 +1,122 @@
-import { Download, ShieldCheck } from "lucide-react";
+import { ArrowRight, Download, FileText, HelpCircle, ListChecks, SearchCheck } from "lucide-react";
 
 import heroImage from "@/assets/hero-illustration.jpg";
 import { Countdown } from "./Countdown";
 import { CountUp, Reveal } from "./Reveal";
 
 const STATS = [
-  { value: 500000, suffix: "+", label: "Students Registered" },
-  { value: 10000, suffix: "+", label: "Partner Schools" },
-  { value: 12, suffix: "", label: "States Covered" },
-  { value: 31000, prefix: "₹", label: "Top National Prize" },
+  { value: 500000, suffix: "+", label: "Students" },
+  { value: 10000, suffix: "+", label: "Schools" },
+  { value: 12, suffix: "", label: "States" },
+  { value: 31000, prefix: "₹", label: "Top Prize" },
+];
+
+const QUICK_LINKS = [
+  { icon: FileText, label: "Registration", href: "#register" },
+  { icon: SearchCheck, label: "Results", href: "/results" },
+  { icon: ListChecks, label: "Schedule", href: "#dates" },
+  { icon: HelpCircle, label: "Support", href: "#contact" },
 ];
 
 export function Hero() {
   return (
-    <section id="home" className="relative overflow-hidden border-b border-border bg-surface">
-      <div
-        className="pointer-events-none absolute -top-24 -right-24 size-[28rem] rounded-full border border-primary/15"
-        aria-hidden="true"
-      />
-      <div
-        className="pointer-events-none absolute -top-8 -right-8 size-[18rem] rounded-full border border-primary/20"
-        aria-hidden="true"
-      />
-      <div
-        className="pointer-events-none absolute -bottom-32 -left-24 size-[26rem] rounded-full border border-gold/25"
-        aria-hidden="true"
-      />
-
-      <div className="relative mx-auto max-w-7xl px-4 py-14 lg:px-8 lg:py-20">
-        <div className="grid items-center gap-12 lg:grid-cols-[1.05fr_0.95fr]">
+    <section id="home" className="border-b border-border bg-background py-10 lg:py-14">
+      <div className="mx-auto max-w-7xl px-4 lg:px-8">
+        <div className="grid items-center gap-8 lg:grid-cols-[1.08fr_0.92fr]">
           <div>
             <Reveal delay={0}>
-              <span className="inline-flex items-center gap-2 rounded-full border border-primary/25 bg-accent px-3.5 py-1.5 text-xs font-semibold tracking-wide text-accent-foreground">
-                <ShieldCheck className="size-3.5" aria-hidden="true" />
-                Session 2026-27 · Registrations Open
+              <span className="inline-flex items-center rounded-full border border-border bg-card px-3 py-1 text-xs font-bold tracking-wide text-secondary">
+                Independent National School Olympiad · 2026-27
               </span>
             </Reveal>
-
             <Reveal delay={100}>
-              <h1 className="mt-5 text-3xl leading-[1.15] font-semibold text-foreground sm:text-4xl lg:text-5xl">
-                India&apos;s Most Trusted School Olympiad — Omniolympiad 2026-27
+              <h1 className="mt-5 max-w-3xl text-4xl leading-tight font-extrabold text-foreground sm:text-5xl lg:text-6xl">
+                A premium assessment portal for academic excellence.
               </h1>
             </Reveal>
-
             <Reveal delay={200}>
-              <p className="mt-5 max-w-xl text-base leading-relaxed text-muted-foreground sm:text-lg">
-                For students of Class 1st to 12th | English &amp; Hindi Medium | National-Level
-                Recognition
+              <p className="mt-5 max-w-2xl text-lg leading-relaxed text-muted-foreground">
+                Omniolympiad helps students from Class 1 to 12 participate in a structured,
+                bilingual, multi-subject Olympiad with certificates, performance reports and merit
+                recognition.
               </p>
             </Reveal>
-
             <Reveal delay={300}>
-              <div className="mt-8 flex flex-wrap items-center gap-4">
+              <div className="mt-8 flex flex-wrap items-center gap-3">
                 <a
                   href="#register"
-                  className="pulse-ring inline-flex items-center rounded-sm bg-primary px-7 py-3.5 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary-dark"
+                  className="inline-flex items-center gap-2 rounded-[10px] bg-secondary px-6 py-3 text-sm font-bold text-white shadow-soft hover:bg-primary focus-visible:ring-2 focus-visible:ring-secondary/30 focus-visible:outline-none"
                 >
-                  Register Now
+                  Register Now <ArrowRight className="size-4" aria-hidden="true" />
                 </a>
                 <a
-                  href="#register"
-                  className="inline-flex items-center gap-2 rounded-sm border border-primary px-7 py-3.5 text-sm font-semibold text-primary transition-colors hover:bg-accent"
+                  href="#downloads"
+                  className="inline-flex items-center gap-2 rounded-[10px] border border-border bg-card px-6 py-3 text-sm font-bold text-primary hover:border-secondary hover:text-secondary focus-visible:ring-2 focus-visible:ring-secondary/30 focus-visible:outline-none"
                 >
-                  <Download className="size-4" aria-hidden="true" />
-                  Download Brochure
+                  <Download className="size-4" aria-hidden="true" /> Download Brochure
                 </a>
               </div>
             </Reveal>
-
             <Reveal delay={400}>
-              <div className="mt-9 max-w-md">
+              <div className="mt-8 max-w-md">
                 <Countdown />
               </div>
             </Reveal>
           </div>
 
-          <Reveal delay={200}>
-            <div className="float-slow relative">
+          <Reveal delay={150}>
+            <div className="rounded-[10px] border border-border bg-card p-3 shadow-lift">
               <img
                 src={heroImage}
-                alt="Omniolympiad students holding certificates, medals and an OMR answer sheet"
+                alt="Students preparing for an Olympiad examination"
                 width={1200}
                 height={1008}
-                className="w-full rounded-lg border border-border bg-card shadow-soft"
+                className="aspect-[6/5] w-full rounded-[8px] object-cover"
               />
-              <div className="absolute -bottom-5 left-4 rounded-md border border-border bg-card px-4 py-3 shadow-lift sm:left-8">
-                <p className="text-[11px] font-semibold tracking-[0.14em] text-muted-foreground uppercase">
-                  Examination Fee
-                </p>
-                <p className="num mt-1 text-xl text-primary">₹250 per student</p>
+              <div className="grid gap-3 border-t border-border pt-3 sm:grid-cols-2">
+                <div className="rounded-[8px] bg-background p-4">
+                  <p className="text-xs font-bold text-muted-foreground uppercase">Exam Fee</p>
+                  <p className="num mt-1 text-2xl text-primary">₹250</p>
+                </div>
+                <div className="rounded-[8px] bg-background p-4">
+                  <p className="text-xs font-bold text-muted-foreground uppercase">Mode</p>
+                  <p className="mt-1 text-sm font-bold text-foreground">Offline · OMR based</p>
+                </div>
               </div>
             </div>
           </Reveal>
         </div>
 
-        <div className="mt-16 grid grid-cols-2 gap-4 border-t border-border pt-8 lg:grid-cols-4">
-          {STATS.map((stat, index) => (
-            <Reveal key={stat.label} delay={index * 100}>
-              <div className="rounded-md border border-border bg-card px-4 py-5 text-center card-lift">
-                <p className="text-2xl text-foreground sm:text-3xl">
-                  <CountUp to={stat.value} prefix={stat.prefix} suffix={stat.suffix} />
-                </p>
-                <p className="mt-2 text-xs font-medium tracking-wide text-muted-foreground uppercase">
-                  {stat.label}
-                </p>
-              </div>
-            </Reveal>
-          ))}
-        </div>
+        <Reveal delay={500}>
+          <div className="mt-10 grid gap-4 lg:grid-cols-[1fr_1.25fr]">
+            <div className="grid grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-2">
+              {QUICK_LINKS.map((item) => (
+                <a
+                  key={item.label}
+                  href={item.href}
+                  className="flex items-center gap-3 rounded-[10px] border border-border bg-card p-4 text-sm font-bold text-foreground shadow-soft hover:border-secondary hover:text-secondary"
+                >
+                  <item.icon className="size-5 text-secondary" aria-hidden="true" /> {item.label}
+                </a>
+              ))}
+            </div>
+            <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
+              {STATS.map((stat, index) => (
+                <div
+                  key={stat.label}
+                  className="rounded-[10px] border border-border bg-card p-4 text-center shadow-soft"
+                >
+                  <p className="text-2xl font-extrabold text-primary sm:text-3xl">
+                    <CountUp to={stat.value} prefix={stat.prefix} suffix={stat.suffix} />
+                  </p>
+                  <p className="mt-1 text-xs font-bold tracking-wide text-muted-foreground uppercase">
+                    {stat.label}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </Reveal>
       </div>
     </section>
   );

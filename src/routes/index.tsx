@@ -7,16 +7,16 @@ import { Faq } from "@/components/site/Faq";
 import { FloatingActions } from "@/components/site/FloatingActions";
 import { Footer } from "@/components/site/Footer";
 import { Gallery } from "@/components/site/Gallery";
+import { InstitutionalHeader } from "@/components/site/InstitutionalHeader";
 import { Hero } from "@/components/site/Hero";
 import { HowToRegister } from "@/components/site/HowToRegister";
 import { ImportantDates } from "@/components/site/ImportantDates";
-import { Navbar } from "@/components/site/Navbar";
+import { NoticeBoard } from "@/components/site/NoticeBoard";
 import { NoticeMarquee } from "@/components/site/NoticeMarquee";
 import { Prizes } from "@/components/site/Prizes";
 import { RegistrationSection } from "@/components/site/RegistrationSection";
 import { Subjects } from "@/components/site/Subjects";
 import { Testimonials } from "@/components/site/Testimonials";
-import { TopUtilityBar } from "@/components/site/TopUtilityBar";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -44,11 +44,11 @@ export const Route = createFileRoute("/")({
 function Index() {
   return (
     <div className="min-h-screen bg-background">
-      <TopUtilityBar />
-      <Navbar />
+      <InstitutionalHeader />
       <NoticeMarquee />
       <main>
         <Hero />
+        <NoticeBoard />
         <About />
         <Eligibility />
         <HowToRegister />

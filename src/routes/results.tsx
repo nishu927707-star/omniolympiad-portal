@@ -4,10 +4,9 @@ import { useState } from "react";
 
 import { FloatingActions } from "@/components/site/FloatingActions";
 import { Footer } from "@/components/site/Footer";
-import { Navbar } from "@/components/site/Navbar";
+import { InstitutionalHeader } from "@/components/site/InstitutionalHeader";
 import { NoticeMarquee } from "@/components/site/NoticeMarquee";
 import { Reveal } from "@/components/site/Reveal";
-import { TopUtilityBar } from "@/components/site/TopUtilityBar";
 import { lookupResult } from "@/lib/olympiad.functions";
 
 export const Route = createFileRoute("/results")({
@@ -71,8 +70,7 @@ function Results() {
 
   return (
     <div className="min-h-screen bg-background">
-      <TopUtilityBar />
-      <Navbar />
+      <InstitutionalHeader />
       <NoticeMarquee />
 
       <main className="border-b border-border bg-surface py-16 lg:py-24">
@@ -85,8 +83,8 @@ function Results() {
             <div className="mt-4 h-px w-24 bg-primary" aria-hidden="true" />
             <p className="mt-4 text-base leading-relaxed text-muted-foreground">
               Enter the roll number printed on the student&apos;s admit card. Results for the
-              2026-27 session are published on 25 November 2026. Sample roll numbers:
-              OMN2026001 – OMN2026005.
+              2026-27 session are published on 25 November 2026. Sample roll numbers: OMN2026001 –
+              OMN2026005.
             </p>
           </Reveal>
 
@@ -130,7 +128,10 @@ function Results() {
 
           {notFound ? (
             <div className="mt-6 flex gap-3 rounded-md border border-border bg-card p-5">
-              <FileSearch className="mt-0.5 size-5 shrink-0 text-muted-foreground" aria-hidden="true" />
+              <FileSearch
+                className="mt-0.5 size-5 shrink-0 text-muted-foreground"
+                aria-hidden="true"
+              />
               <p className="text-sm leading-relaxed text-muted-foreground">
                 No result was found against this roll number. Please verify the number on the admit
                 card, or contact the examination cell if the discrepancy continues.
