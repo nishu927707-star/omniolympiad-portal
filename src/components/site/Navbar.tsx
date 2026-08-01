@@ -32,7 +32,7 @@ export function Navbar() {
       }`}
     >
       <nav
-        className={`mx-auto grid max-w-7xl grid-cols-[minmax(0,1fr)_auto] items-center gap-4 px-4 transition-all duration-300 ease-out lg:px-8 ${
+        className={`mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 transition-all duration-300 ease-out lg:px-8 ${
           scrolled ? "h-16" : "h-20"
         }`}
         aria-label="Main navigation"
